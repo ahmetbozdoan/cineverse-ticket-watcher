@@ -9,9 +9,7 @@
     "storage"
   ],
   "host_permissions": [
-    "https://www.paribucineverse.com/*",
-    "http://*/*",
-    "https://*/*"
+    "https://*.paribucineverse.com/*"
   ],
   "background": {
     "service_worker": "background.js"

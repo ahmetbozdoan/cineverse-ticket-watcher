@@ -18,7 +18,11 @@ Paribu Cineverse sinemalarında, ilgilendiğiniz bilet tarihleri veya özel gös
 
 Eklenti, ayarladığınız Paribu Cineverse sayfasında (örn: bir sinemanın seans sayfası) belirlediğiniz metni (örn: "25 Aralık", "Ön Satış", "IMAX" vb.) arar. Bu metin sayfada belirdiğinde size habel verir.
 
-## 🚀 Kurulum
+## �️ Chrome Web Mağazası
+
+Bu eklenti Chrome Web Mağazası'nda yayınlanmak üzere hazırlanmıştır. Yayınlandığında buradan indirme linki paylaşılacaktır.
+
+## �🚀 Manuel Kurulum (Geliştirici Modu)
 
 ### 1. Dosyaları İndirin
 
