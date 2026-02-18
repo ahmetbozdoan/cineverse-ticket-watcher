@@ -87,8 +87,6 @@ cineverse-bilet-takip/
 │   ├── icon16.png
 │   ├── icon48.png
 │   ├── icon128.png
-│   ├── generate_icons.html
-│   └── README.md
 ├── README.md               # Bu dosya
 └── .gitignore
 ```
